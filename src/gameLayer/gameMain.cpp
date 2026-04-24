@@ -1,8 +1,10 @@
 #include <raylib.h>
 #include "gameMain.h"
+#include "imgui.h"
 
 bool initGame()
-{
+{	
+	gameData = {};
 	return true;
 }
 
@@ -14,7 +16,12 @@ bool updateGame()
 	c.b = 200;
 	c.a = 255;
 
-	DrawText("Congrats! You created your first window!", 190, 200, 20, c);
+	if(IsKeyDown(KEY_RIGHT)) 	gameData.posX++;
+	if(IsKeyDown(KEY_LEFT)) 	gameData.posX--;
+	if(IsKeyDown(KEY_DOWN)) 	gameData.posY++;
+	if(IsKeyDown(KEY_UP)) 		gameData.posY--;
+
+	DrawRectangle(gameData.posX,gameData.posY,50,50,c);
 
 	return true;
 }

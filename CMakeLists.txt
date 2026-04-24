@@ -115,3 +115,17 @@ target_link_libraries("${CMAKE_PROJECT_NAME}" PRIVATE ${RAYLIB_LIBRARY} imgui rl
 
 
 
+find_program(CLANG_FORMAT_EXE NAMES clang-format)
+
+if(CLANG_FORMAT_EXE)
+
+    file(GLOB_RECURSE FORMAT_SOURCES 
+        "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp" 
+        "${CMAKE_CURRENT_SOURCE_DIR}/src/*.h"
+    )
+
+    add_custom_target(format
+        COMMAND ${CLANG_FORMAT_EXE} -i ${FORMAT_SOURCES}
+        COMMENT "Code format"
+    )
+endif()

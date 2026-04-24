@@ -1,0 +1,28 @@
+---
+Language: Cpp
+BasedOnStyle: LLVM
+
+# Basic configuration
+AccessModifierOffset: -4
+AlignAfterOpenBracket: Align
+AlignOperands: true
+AllowShortFunctionsOnASingleLine: Empty
+BreakBeforeBrackets: Attach
+ColumnLimit: 100
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# C++17 & optimizations
+Standard: c++17
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^<.*'
+    Priority: 1
+  - Regex: '.*'
+    Priority: 2
+
+# Other
+MaxEmptyLinesToKeep: 2
+PackConstructors: false
+SpacesBeforeTrailingComments: 2

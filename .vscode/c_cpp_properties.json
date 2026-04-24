@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "Win-Clang",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/src/platform",
+                "${workspaceFolder}/src/gameLayer",
+                "${workspaceFolder}/thirdparty/raylib/include",
+                "${workspaceFolder}/thirdparty/imgui-docking",
+                "${workspaceFolder}/thirdparty/rlImgui"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:/Program Files/LLVM/bin/clang++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-clang-x64",
+            "configurationProvider": "ms-vscode.cmake-tools"
+        }
+    ],
+    "version": 4
+}
